@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Social Links</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0eafc, #cfdef3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        /* Container Utama */
+        .container {
+            background: #ffffff;
+            width: 100%;
+            max-width: 480px; /* Batas maksimal lebar agar rapi di komputer */
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        /* Profil */
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            margin-bottom: 15px;
+        }
+
+        .profile-name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .profile-bio {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* Link Buttons */
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 16px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            color: #fff;
+        }
+
+        .link-card i {
+            position: absolute;
+            left: 20px;
+            font-size: 1.3rem;
+        }
+
+        .link-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        /* Warna Khusus Media Sosial */
+        .instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+
+        .tiktok {
+            background-color: #010101;
+        }
+
+        .whatsapp {
+            background-color: #25D366;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="fahri.png" alt="Foto Profil" class="profile-img">
+        
+        <h1 class="profile-name">Fahri Akbar</h1>
+        <p class="profile-bio">Selamat datang di halaman resmi saya. Silakan hubungi atau ikuti saya di media sosial!</p>
+
+        <div class="links-wrapper">
+            
+            <a href="https://www.instagram.com/ri_250526?igsh=N2l1ZG5mdGl6enZu" target="_blank" class="link-card instagram">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+
+            <a href="https://vm.tiktok.com/ZS9jhUBpeJcbh-S9aln/" target="_blank" class="link-card tiktok">
+                <i class="fab fa-tiktok"></i> TikTok
+            </a>
+
+            <a href="Whas.html" target="_blank" class="link-card whatsapp">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+
+        </div>
+
+        <div class="footer">
+            &copy; 2026 @Fahri. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>
